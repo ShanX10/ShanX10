@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi, I'm Israr Chano 👋
 
-<!--
-**ShanX10/ShanX10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+I'm a self-taught IT professional with hands-on training in Linux, Java, software testing, and automation. I'm passionate about learning new technologies and building practical solutions through automation and software development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently focused on:
+- Java
+- Selenium WebDriver
+- TestNG
+- Cucumber (BDD)
+- Linux
+- Bash Scripting
+- Software Testing
+- AI & Automation
+
+## Technical Skills
+
+- Java
+- Selenium WebDriver
+- TestNG
+- Cucumber
+- Linux
+- Bash
+- Jira
+- Manual Testing
+- Automation Testing
+
+## Featured Projects
+
+- 🚀 Automation
+- 🚀 Cucumber
+- 🚀 Java
+- 🚀 Java-Fundamentals
+
+## Currently Learning
+
+- Python
+- Artificial Intelligence
+- Prompt Engineering
+- AI Automation
+
+## Contact
+
+GitHub: github.com/ShanX10
